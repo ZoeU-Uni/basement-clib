@@ -1,1 +1,0 @@
-This document contains the various Python scripts. There are five different scripts, and the scripts `obtention_elevation`, `RMSE_BasementvsExp` and `color_gradient_maps` also have an English version marked `_EN`. 
