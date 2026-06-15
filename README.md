@@ -1,6 +1,6 @@
 # BASEMENT Calibration Pipeline
 
-Automated calibration pipeline for **BASEMENT v4.2** (1D morphodynamic model), developed as part of a Master's thesis project. The pipeline runs a grid search over Manning's roughness coefficient $n$ and the Meyer-Peter & Müller bedload factor $\alpha$, computes RMSE against laboratory measurements, and visualises results as colour gradient heatmaps.
+Automated calibration pipeline for **BASEMENT v4.2**, developed as part of a Master's thesis project. The pipeline runs a grid search over Manning's roughness coefficient $n$ and the Meyer-Peter & Müller bedload factor $\alpha$, computes RMSE against laboratory measurements, and visualises results as colour gradient heatmaps.
 
 ---
 
