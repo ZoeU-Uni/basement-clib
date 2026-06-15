@@ -184,9 +184,6 @@ Then open the notebooks in order: `Obtention_elevations.ipynb` → `RMSE_Basemen
 - [BASEMENT Python tools](https://basement.ethz.ch/download/tools/python-scripts.html)
 - [BASEMENT example cases](https://github.com/zlbigchief/BASEMENTcases)
 
-### Scientific References
-- Meyer-Peter, E. & Müller, R. (1948). *Formulas for bed-load transport.* IAHSR 2nd Meeting, Stockholm.
-- Manning, R. (1891). *On the flow of water in open channels and pipes.*
 
 ### Python Libraries
 - [NumPy](https://numpy.org)
@@ -209,12 +206,7 @@ Then open the notebooks in order: `Obtention_elevations.ipynb` → `RMSE_Basemen
 - [BASEMENT v4.2 — Documentation officielle](https://basement.ethz.ch/download/documentation.html)
 - [BASEMENT — Forum ETH Zurich](https://forum.basement.ethz.ch/)
 - [BASEMENT Python Tools](https://basement.ethz.ch/download/tools/python-scripts.html)
-- Meyer-Peter, E. & Müller, R. (1948). *Formulas for bed-load transport*. 
-  IAHSR 2nd meeting, Stockholm, appendix 2.
   → formule MPM utilisée dans le modèle (`bedload_formula: mpm`)
-- van Rijn, L.C. (1984). *Sediment transport — Part I: Bed load transport*. 
-  Journal of Hydraulic Engineering, 110(10).
-  → approche `theta_critical_vanrijn` utilisée dans le modèle
 ---
 
 ## Author
